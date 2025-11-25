@@ -1,0 +1,9 @@
+[
+    {
+        "target": "scanme.nmap.org",
+        "port": 22,
+        "state": "open",
+        "rtt": 0.051232,
+        "banner": "SSH-2.0-OpenSSH_6.6.1"
+    }
+]
